@@ -23,7 +23,7 @@ This is a work of fiction. Names, characters, places, and events are either prod
 Obviously, this repository is a portfolio of Python files from PLTW! However, this is more than a hoard of Python files. Many of the files demonstrate various functions of Python - such as loops, math methods, turtle graphics, and lots more. All files are sorted by the assignment name, alongside what each file demonstrates.
 **The files are sorted this way: 
 
-## **PLTW CSP Unit 1 (PLTW Activities 1.1.2 - 1.1.5). This is a demonstration of a variety of Python Turtle Graphics methods.**
+## PLTW CSP Unit 1 (PLTW Activities 1.1.2 - 1.1.5). This is a demonstration of a variety of Python Turtle Graphics methods.
 
 ### The Unit 1 files include:
 - PLTW Activity 1.1.2 (basic turtle geometry)
@@ -34,7 +34,7 @@ Obviously, this repository is a portfolio of Python files from PLTW! However, th
 - Grandma Ester's Cookies (using for loops and while loops to repeat blocks of text)
 - Project STEM Addition (using the Order of Operations and mathematical operators in Python)
 
-## **PLTW CSP Unit 2 (PLTW Activities 1.1.6-1.1.8.) This is a demonstration of more Turtle methods, alongside the use of loops and other explicit Turtle methods.)**
+## PLTW CSP Unit 2 (PLTW Activities 1.1.6-1.1.8.) This is a demonstration of more Turtle methods, alongside the use of loops and other explicit Turtle methods.)
 
 ### The Unit 2 files include:
 - PLTW Activity 1.1.6 (using Turtle to debug an image and repair it)
@@ -45,7 +45,7 @@ Obviously, this repository is a portfolio of Python files from PLTW! However, th
 - A supplement to PLTW Activity 1.1.8 using a grade tracker, demonstrating for and while loops to calculate a test score
 - A Tip Percentage Function using if/elif/else statements
 
-## **PLTW CSP Unit 3 (PLTW Activities 1.2.1, 1.2.2, and other general activities.) This is a demonstration of creating a customized module to build a game scoreboard, pushing the Turtle module to its limits with a game of UNO, alongside an exploration of the core technology of the Internet.) **
+## PLTW CSP Unit 3 (PLTW Activities 1.2.1, 1.2.2, and other general activities.) This is a demonstration of creating a customized module to build a game scoreboard, pushing the Turtle module to its limits with a game of UNO, alongside an exploration of the core technology of the Internet.) 
 
 ### The Unit 3 files include:
 - PLTW Activities 1.2.1 and 1.2.2 (both of these activities compliment one another, as 1.2.1 is a basis of a game called 'Catch-A-Turtle,' which is a challenging game using a timer, turtle modules, and an all-custom leaderboard module built in Python to create a leaderboard built with Turtle)
